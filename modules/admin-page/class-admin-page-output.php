@@ -314,6 +314,12 @@ class Admin_Page_Output extends Base_Output {
 	 */
 	public function restrict_frontend() {
 		if ( ! is_singular( 'udb_admin_page' ) ) {
+			// Lists of admin pages (e.g. ?post_type=udb_admin_page, also as a feed) aren't needed on the frontend: nobody gets them.
+			if ( in_array( 'udb_admin_page', (array) get_query_var( 'post_type' ), true ) ) {
+				wp_safe_redirect( home_url() );
+				exit;
+			}
+
 			return;
 		}
 

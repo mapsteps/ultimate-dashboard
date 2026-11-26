@@ -127,6 +127,9 @@ Multisite support is available in [Ultimate Dashboard PRO](https://ultimatedashb
 
 == Changelog ==
 
+= Next release =
+* Fixed: Logged-out visitors could read published admin pages through the admin page list address. Reported by kta1kri
+
 = 4.0.1 | November 19, 2026 =
 * Fixed: Custom login URL could be bypassed with "wp-signup" or "wp-activate" in the wp-login.php address. Reported by Hamza Tlili
 * Fixed: The Screen Options tab appeared on admin screens that have no options
