@@ -11,3 +11,6 @@ phpcs.xml
 PRO-DEPENDENCIES.md
 README.md
 vendor
+CLAUDE.md
+docs
+docs-screenshots
