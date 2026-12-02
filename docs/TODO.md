@@ -2,11 +2,6 @@
 
 The one list of open work. New items go here and nowhere else; finished ones are deleted.
 
-## Open
-
-- Tools: export/import run as sanitize callbacks of fake options via `options.php`. Clean fix: admin-post handlers,
-  but PRO removes `Tool_Module::add_settings` on multisite subsites, so change it together with PRO.
-
 ## Ideas for free (the owner picked them, Nov 12, 2026; check each isn't in PRO first)
 
 - Maintenance mode / coming-soon screen (could reuse the login customizer look)
