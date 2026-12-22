@@ -4,7 +4,7 @@
  *
  * Usage: php bin/check-pro-deps.php
  *
- * The list lives in bin/pro-deps.json, the explanation in PRO-DEPENDENCIES.md.
+ * The list lives in bin/pro-deps.json.
  * Dev only, never shipped.
  *
  * @package Ultimate_Dashboard

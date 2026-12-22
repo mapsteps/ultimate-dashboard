@@ -8,3 +8,8 @@ Thumbs.db
 
 # Composer
 /vendor/
+
+# Internal notes are not kept in this repository
+/CLAUDE.md
+/docs/
+/PRO-DEPENDENCIES.md
