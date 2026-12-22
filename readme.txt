@@ -129,6 +129,8 @@ Multisite support is available in [Ultimate Dashboard PRO](https://ultimatedashb
 
 = Next release =
 * Fixed: Logged-out visitors could read published admin pages through the admin page list address. Reported by kta1kri
+* Fixed: Logged-out visitors could find out the custom login URL through a few special requests. Reported by kta1kri
+* Fixed: Caching plugins could store the custom login page, which could cause false login errors
 
 = 4.0.1 | November 19, 2026 =
 * Fixed: Custom login URL could be bypassed with "wp-signup" or "wp-activate" in the wp-login.php address. Reported by Hamza Tlili

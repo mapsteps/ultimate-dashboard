@@ -187,7 +187,13 @@ class Login_Redirect_Output extends Base_Output {
 		$uri = $this->get_request_uri();
 
 		// Match the running script exactly: "wp-signup" anywhere in the URI (e.g. "/wp-login.php?wp-signup=1") must not skip the checks below.
+		// On a single site, WordPress sends both to the registration form, which would reveal the new login URL: treat them like the old login page.
 		if ( ! is_multisite() && ( 'wp-signup.php' === $pagenow || 'wp-activate.php' === $pagenow ) ) {
+			$pagenow = 'index.php';
+
+			$this->is_old_login_page = true;
+			$_SERVER['REQUEST_URI']  = $this->maybe_trailingslashit( '/' . str_repeat( '-/', 10 ) );
+
 			return;
 		}
 
@@ -310,10 +316,7 @@ class Login_Redirect_Output extends Base_Output {
 
 		global $pagenow;
 
-		$request      = wp_parse_url( $this->get_request_uri() );
-		$request_path = isset( $request['path'] ) ? $request['path'] : '';
-
-		if ( is_admin() && ! is_user_logged_in() && ! wp_doing_ajax() && 'admin-post.php' !== $pagenow && '/wp-admin/options.php' !== $request_path ) {
+		if ( is_admin() && ! is_user_logged_in() && ! wp_doing_ajax() && 'admin-post.php' !== $pagenow ) {
 			wp_safe_redirect( $this->wp_admin_redirect_url() );
 			exit;
 		}
@@ -329,8 +332,11 @@ class Login_Redirect_Output extends Base_Output {
 		 * Let wp-login.php handle the password protected post form (action=postpass).
 		 * Check $_REQUEST (not $_GET) because that's what wp-login.php uses to determine the action,
 		 * and a POST "action" field would override the one in the query string.
+		 *
+		 * "key" and "checkemail" in the query string make wp-login.php ignore the action and
+		 * show (or redirect to) a login screen, so those requests aren't let through.
 		 */
-		if ( isset( $_REQUEST['action'] ) && 'postpass' === $_REQUEST['action'] && isset( $_POST['post_password'] ) ) {
+		if ( isset( $_REQUEST['action'] ) && 'postpass' === $_REQUEST['action'] && isset( $_POST['post_password'] ) && ! isset( $_GET['key'] ) && ! isset( $_GET['checkemail'] ) ) {
 			return;
 		}
 
@@ -544,7 +550,35 @@ class Login_Redirect_Output extends Base_Output {
 			return $location;
 		}
 
+		// Don't turn a redirect target the visitor sent along into the new login URL, that would reveal it.
+		if ( ! $this->is_new_login_page && ! is_user_logged_in() && $this->is_old_login_url_requested() ) {
+			return $location;
+		}
+
 		return $this->filter_old_login_page( $location );
+
+	}
+
+	/**
+	 * Whether the visitor asked to be redirected to wp-login.php (the "redirect_to" field).
+	 *
+	 * @return bool
+	 */
+	public function is_old_login_url_requested() {
+
+		// phpcs:ignore WordPress.Security.NonceVerification -- Only compared, never output or stored.
+		foreach ( array( $_GET, $_POST ) as $fields ) {
+			if ( ! isset( $fields['redirect_to'] ) || ! is_string( $fields['redirect_to'] ) ) {
+				continue;
+			}
+
+			// Cleaned like WordPress cleans it before redirecting, so hidden characters can't get past this check.
+			if ( false !== stripos( wp_sanitize_redirect( wp_unslash( $fields['redirect_to'] ) ), 'wp-login.php' ) ) {
+				return true;
+			}
+		}
+
+		return false;
 
 	}
 
