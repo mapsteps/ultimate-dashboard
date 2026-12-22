@@ -23,8 +23,6 @@ return function () {
 		/* translators: %1$s: Site URL */
 		echo wp_kses_post( sprintf( __( 'Change the login URL and prevent users from accessing <code>%1$s/wp-login.php</code>.', 'ultimate-dashboard' ), esc_url( site_url() ) ) );
 		?>
-		<br>
-		<?php esc_html_e( 'Using a caching plugin? Exclude this URL from caching, also at your host or Cloudflare if they cache pages.', 'ultimate-dashboard' ); ?>
 	</p>
 
 	<?php
