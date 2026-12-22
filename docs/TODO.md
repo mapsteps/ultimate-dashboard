@@ -2,6 +2,12 @@
 
 The one list of open work. New items go here and nowhere else; finished ones are deleted.
 
+## Next: PRO 4.0.1 (right after free 4.0.2)
+
+- Two local commits in PRO are ready (see its git log). Still to do: version, changelog, the three zips (`CLAUDE.md`,
+  "PRO release builds"), merge master into `bundle`.
+- This repo is public: no details here about anything not yet released in PRO.
+
 ## Ideas for free (the owner picked them, Nov 12, 2026; check each isn't in PRO first)
 
 - Maintenance mode / coming-soon screen (could reuse the login customizer look)

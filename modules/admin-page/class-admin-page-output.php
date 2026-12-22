@@ -72,6 +72,7 @@ class Admin_Page_Output extends Base_Output {
 
 		add_action( 'admin_menu', array( $this, 'setup_menu' ) );
 		add_action( 'wp', array( $this, 'restrict_frontend' ) );
+		add_filter( 'oembed_request_post_id', array( $this, 'exclude_from_oembed' ) );
 
 	}
 
@@ -313,6 +314,11 @@ class Admin_Page_Output extends Base_Output {
 	 * Prevent admin pages from being accessed from frontend.
 	 */
 	public function restrict_frontend() {
+		// WordPress runs the same hook for the Admin Pages list in the admin area.
+		if ( is_admin() ) {
+			return;
+		}
+
 		if ( ! is_singular( 'udb_admin_page' ) ) {
 			// Lists of admin pages (e.g. ?post_type=udb_admin_page, also as a feed) aren't needed on the frontend: nobody gets them.
 			if ( in_array( 'udb_admin_page', (array) get_query_var( 'post_type' ), true ) ) {
@@ -336,6 +342,23 @@ class Admin_Page_Output extends Base_Output {
 
 		wp_safe_redirect( home_url() );
 		exit;
+	}
+
+	/**
+	 * Keep admin pages (their title) out of embeds for everyone who can't edit them.
+	 *
+	 * @param int $post_id The post ID.
+	 *
+	 * @return int The post ID, 0 if it's an admin page.
+	 */
+	public function exclude_from_oembed( $post_id ) {
+
+		if ( $post_id && 'udb_admin_page' === get_post_type( $post_id ) && ! current_user_can( get_post_type_object( 'udb_admin_page' )->cap->edit_posts ) ) {
+			return 0;
+		}
+
+		return $post_id;
+
 	}
 
 }
