@@ -212,6 +212,13 @@ class Login_Redirect_Output extends Base_Output {
 			$pagenow = 'wp-login.php';
 
 			$this->is_new_login_page = true;
+
+			// Caching plugins don't know this URL is a login page: tell them not to store it.
+			if ( ! defined( 'DONOTCACHEPAGE' ) ) {
+				define( 'DONOTCACHEPAGE', true );
+			}
+
+			nocache_headers();
 		} elseif ( ! is_admin() && ( $has_register_slug || site_url( 'wp-register', 'relative' ) === $request_path ) ) {
 			$pagenow = 'index.php';
 
