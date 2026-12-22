@@ -2,9 +2,9 @@
 Contributors: davidvongries
 Tags: custom dashboard, dashboard widgets, custom login, white label, login url
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.0.1
+Stable tag: 4.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -127,10 +127,12 @@ Multisite support is available in [Ultimate Dashboard PRO](https://ultimatedashb
 
 == Changelog ==
 
-= Next release =
+= 4.0.2 | December 22, 2026 =
 * Fixed: Logged-out visitors could read published admin pages through the admin page list address. Reported by kta1kri
+* Fixed: Embeds could show logged-out visitors the title of published admin pages
 * Fixed: Logged-out visitors could find out the custom login URL through a few special requests. Reported by kta1kri
 * Fixed: Caching plugins could store the custom login page, which could cause false login errors
+* Fixed: Fields, labels and buttons on the settings pages didn't always line up
 
 = 4.0.1 | November 19, 2026 =
 * Fixed: Custom login URL could be bypassed with "wp-signup" or "wp-activate" in the wp-login.php address. Reported by Hamza Tlili
