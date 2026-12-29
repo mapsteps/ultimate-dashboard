@@ -1,6 +1,6 @@
 === Ultimate Dashboard – Custom WordPress Dashboard ===
 Contributors: davidvongries
-Tags: custom dashboard, dashboard widgets, custom login, white label, login url
+Tags: custom dashboard, dashboard widgets, custom login, white label, admin menu
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.4
@@ -8,15 +8,15 @@ Stable tag: 4.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Replace the default dashboard widgets with your own, customize the login screen, change the login URL & clean up the WordPress admin area.
+Replace the dashboard widgets with your own, customize the login page, change the login URL & white label the WordPress admin for your clients.
 
 == Description ==
 
-**[Ultimate Dashboard](https://ultimatedashboard.io/?utm_source=repository&utm_medium=link&utm_campaign=udb)** is the #1 plugin to **customize the WordPress dashboard**. Replace the default dashboard widgets with your own, point your clients to the places that matter and give the WordPress admin area a more meaningful use.
+**[Ultimate Dashboard](https://ultimatedashboard.io/?utm_source=repository&utm_medium=link&utm_campaign=udb)** is the #1 plugin to **customize the WordPress dashboard**. Your clients log in and see WordPress news and boxes they never asked for. Replace them with a **client dashboard** that shows them where to go: edit a page, check their orders, contact you.
 
-Lightweight, modular and built for agencies & freelancers who hand over websites to clients. A short setup wizard helps you get started, and you can turn off every part you don't need.
+Made for agencies & freelancers who hand over websites to clients. A short setup wizard helps you get started, and you can turn off every part you don't need.
 
-== Why choose Ultimate Dashboard? ==
+== Free features ==
 
 = ❌ Remove dashboard widgets =
 Remove all or individual default WordPress dashboard widgets with a single click, and hide the welcome panel or replace it with your own content.
@@ -50,19 +50,28 @@ Add custom CSS to the **WordPress dashboard**, the entire **admin area** or the 
 
 === 🏆 Ultimate Dashboard PRO ===
 
-Take it further with **[Ultimate Dashboard PRO](https://ultimatedashboard.io/?utm_source=repository&utm_medium=link&utm_campaign=udb)**:
+The free plugin covers the dashboard and the login page. With **[Ultimate Dashboard PRO](https://ultimatedashboard.io/pro/?utm_source=repository&utm_medium=link&utm_campaign=udb&utm_content=pro_intro)** you customize the whole WordPress admin area:
 
-* Admin Menu Editor
-* Admin Bar Editor
-* Remove 3rd party dashboard widgets
-* Restrict dashboard widgets & admin pages to specific users or user roles
-* Fully white label & rebrand WordPress
-* Advanced Login Customizer features
-* Create admin pages & a custom dashboard with the Block Editor, Elementor, Divi, Bricks, Breakdance, Beaver Builder, Oxygen & Brizy
+= 🧭 Admin Menu Editor =
+**Hide admin menu items** your clients don't need, for each user role or for single users. Rename, reorder & add menu items, and change their icons.
+
+= 🎛️ Admin Bar Editor =
+Hide, rearrange & add items in the WordPress admin bar, for each user role or for single users.
+
+= 🏷️ White label WordPress =
+Use your own colors in the entire admin area, and your logo in the admin bar & block editor.
+
+= 🧩 Build the dashboard with your page builder =
+Replace the whole WordPress dashboard with a layout made in the Block Editor, Elementor, Divi, Bricks, Breakdance, Beaver Builder, Oxygen or Brizy. Works for custom admin pages, too.
+
+= 🚀 More in PRO =
+* Remove dashboard widgets added by other plugins
+* Show widgets & admin pages only to specific users or user roles
 * Video & contact form widgets
-* WordPress multisite support
+* More layouts for the login page
+* WordPress multisite: set up one site, and the whole network uses it (Unlimited plan)
 
-Get **[Ultimate Dashboard PRO](https://ultimatedashboard.io/?utm_source=repository&utm_medium=link&utm_campaign=udb)** today!
+**[See everything in PRO](https://ultimatedashboard.io/pro/?utm_source=repository&utm_medium=link&utm_campaign=udb&utm_content=pro_end)**. If it's not for you, you get your money back within 14 days.
 
 ---------
 
@@ -76,7 +85,7 @@ If you like Ultimate Dashboard make sure to check out our other products:
 
 == External services ==
 
-The setup wizard offers an optional newsletter sign-up. Only if you enter your name and email address and click subscribe, they are sent to ultimatedashboard.io, which adds you to our newsletter at MailerLite. Nothing is sent otherwise. ultimatedashboard.io: [Privacy](https://ultimatedashboard.io/privacy-policy/). MailerLite: [Terms](https://www.mailerlite.com/legal/terms-of-service), [Privacy](https://www.mailerlite.com/legal/privacy-policy).
+The setup wizard offers an optional newsletter sign-up. Only if you enter your name and email address and click subscribe, they are sent to our website, ultimatedashboard.io, and you're added to our newsletter once you confirm your email address. Nothing is sent otherwise. ultimatedashboard.io: [Terms](https://ultimatedashboard.io/terms-conditions/), [Privacy](https://ultimatedashboard.io/privacy-policy/).
 
 == Installation ==
 1. In your WordPress admin, go to *Plugins → Add New Plugin* and search for "Ultimate Dashboard".
@@ -89,10 +98,13 @@ The setup wizard offers an optional newsletter sign-up. Only if you enter your n
 Go to *Ultimate Dashboard → Add Dashboard Widget*. All your widgets are listed under *Ultimate Dashboard → All Widgets*.
 
 = Can I build the dashboard with a page builder? =
-Yes, with [Ultimate Dashboard PRO](https://ultimatedashboard.io/?utm_source=repository&utm_medium=link&utm_campaign=udb). Build the whole dashboard or custom admin pages with the Block Editor, Elementor, Divi, Bricks, Breakdance, Beaver Builder, Oxygen or Brizy.
+Yes, with [Ultimate Dashboard PRO](https://ultimatedashboard.io/pro/?utm_source=repository&utm_medium=link&utm_campaign=udb&utm_content=faq_page_builder). Build the whole dashboard or custom admin pages with the Block Editor, Elementor, Divi, Bricks, Breakdance, Beaver Builder, Oxygen or Brizy.
+
+= Can I hide admin menu items for my clients? =
+Yes, with the Admin Menu Editor in [Ultimate Dashboard PRO](https://ultimatedashboard.io/pro/?utm_source=repository&utm_medium=link&utm_campaign=udb&utm_content=faq_admin_menu). Pick a user role or a single user and click the eye icon next to a menu item to hide it. Hiding keeps the menu tidy, but it doesn't lock the page behind it: what someone is allowed to do still depends on their user role. You can try the editor in the free version, but saving needs PRO.
 
 = Can I white label WordPress for my clients? =
-Yes. The free version lets you change the admin footer & version text, the "Howdy" text and the login page. [Ultimate Dashboard PRO](https://ultimatedashboard.io/?utm_source=repository&utm_medium=link&utm_campaign=udb) adds your own admin colors, logo, admin menu and admin bar.
+Yes. The free version lets you change the admin footer & version text, the "Howdy" text and the login page. [Ultimate Dashboard PRO](https://ultimatedashboard.io/pro/?utm_source=repository&utm_medium=link&utm_campaign=udb&utm_content=faq_white_label) adds your own admin colors, logo, admin menu and admin bar.
 
 = I changed the login URL and forgot it. How do I log in? =
 Rename the `ultimate-dashboard` folder in `/wp-content/plugins/` via FTP or your host's file manager. This turns the plugin off and the default `/wp-login.php` works again. Rename it back once you're logged in and check the URL under *Ultimate Dashboard → Login Redirect*.
@@ -110,7 +122,7 @@ No. Ultimate Dashboard loads nothing on the frontend of your website, only in th
 No. Your widgets and settings are only removed if you turn on *Remove Data on Uninstall* under *Ultimate Dashboard → Settings* and then delete the plugin.
 
 = Does it work on WordPress multisite? =
-Multisite support is available in [Ultimate Dashboard PRO](https://ultimatedashboard.io/?utm_source=repository&utm_medium=link&utm_campaign=udb).
+Multisite support is available in [Ultimate Dashboard PRO](https://ultimatedashboard.io/pro/?utm_source=repository&utm_medium=link&utm_campaign=udb&utm_content=faq_multisite), in the Unlimited plan.
 
 == Screenshots ==
 1. A custom dashboard with your own welcome panel and icon widgets
@@ -120,7 +132,7 @@ Multisite support is available in [Ultimate Dashboard PRO](https://ultimatedashb
 5. A custom admin page
 6. Login Customizer: design your own login page
 7. Login Redirect: change the login URL and redirect users after login
-8. White Label
+8. White Label (colors, logo & layout are PRO)
 9. Admin Menu Editor (PRO)
 10. Admin Bar Editor (PRO)
 11. Turn each module on or off
