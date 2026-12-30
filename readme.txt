@@ -56,7 +56,7 @@ The free plugin covers the dashboard and the login page. With **[Ultimate Dashbo
 **Hide admin menu items** your clients don't need, for each user role or for single users. Rename, reorder & add menu items, and change their icons.
 
 = 🎛️ Admin Bar Editor =
-Hide, rearrange & add items in the WordPress admin bar, for each user role or for single users.
+Hide, rename, rearrange & add items in the WordPress admin bar.
 
 = 🏷️ White label WordPress =
 Use your own colors in the entire admin area, and your logo in the admin bar & block editor.
